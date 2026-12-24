@@ -1,11 +1,13 @@
-import sys
+def Cube(iValue):
+    iResult = iValue * iValue * iValue
+    return iResult
+    
 
-a = 10
-b = 10.5
-c = "Python"
-d = [10, 20, 30]
+def main():
+    iNo = int(input("Enter  number: "))
+    
+    iRet = Cube(iNo)
+    print("Cube of the number is: ", iRet)
 
-print("Integer Size:", sys.getsizeof(a))
-print("Float Size:", sys.getsizeof(b))
-print("String Size:", sys.getsizeof(c))
-print("List Size:", sys.getsizeof(d))
+if(__name__ == "__main__"):
+    main()

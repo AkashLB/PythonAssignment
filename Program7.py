@@ -1,4 +1,15 @@
-name = input("Enter your name: ")
-age = int(input("Enter your age: "))
+def SumofNumbers(iValue):
+    iResult = 0
+    for i in range(1, iValue + 1):
+        iResult = i + iResult
+        
+    return iResult
+    print()
+def main():
+    iNo = int(input("Enter  number: "))
+    
+    iRet = SumofNumbers(iNo)
+    print("Sum of numbers is: ", iRet)
 
-print("Hello", name, ", you will turn", age + 1, "next year.")
+if(__name__ == "__main__"):
+    main()

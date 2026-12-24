@@ -1,5 +1,9 @@
-x = 100
+def Display():
+    print("Jay Ganesh...")
 
-print("Value:", x)
-print("Type:", type(x))
-print("Memory Address:", id(x))
+
+def main():
+    Display()
+
+if(__name__ == "__main__"):
+    main()

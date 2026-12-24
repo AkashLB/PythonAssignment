@@ -1,6 +1,14 @@
-age = input("Enter your age: ")
+def Table(iValue):
+    iResult = 1
+    for i in range(1, 11):
+        iResult = iValue * i
+        print(iResult," ",end="")
 
-age = int(age)
+    print()
+def main():
+    iNo = int(input("Enter  number: "))
+    
+    Table(iNo)
 
-print("Age:", age)
-print("Data Type:", type(age))
+if(__name__ == "__main__"):
+    main()
