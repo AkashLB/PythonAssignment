@@ -1,15 +1,25 @@
-def Factorial(iValue):
-    iResult = 1
-    for i in range(1, iValue + 1):
-        iResult = i * iResult
-        
-    return iResult
-    print()
+def add(iNo1, iNo2):
+    return iNo1 + iNo2
+
+def substract(iNo1, iNo2):
+    return iNo1 - iNo2
+
+def multiply(iNo1, iNo2):
+    return iNo1 * iNo2
+
+def divide(iNo1, iNo2):
+    if(iNo2 == 0):
+        return "Division by zero is not allowed."
+    return iNo1 / iNo2 
+
 def main():
-    iNo = int(input("Enter  number: "))
-    
-    iRet = Factorial(iNo)
-    print("Factorial of number is: ", iRet)
+    iNo1 = int(input("Enter first number: "))
+    iNo2 = int(input("Enter second number: "))
+
+    print("Addition:", add(iNo1, iNo2))
+    print("Subtraction:", substract(iNo1, iNo2))
+    print("Multiplication:", multiply(iNo1, iNo2))
+    print("Division:", divide(iNo1, iNo2))
 
 if(__name__ == "__main__"):
     main()

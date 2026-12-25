@@ -1,16 +1,15 @@
-def chkGreater(iValue1, iValue2):
-    if(iValue1 > iValue2):
-        return iValue1
-    else:
-        return iValue2
+def sumOfDigits(iNo):
+    iSum = 0
+    while(iNo != 0):
+        iSum += (iNo % 10)
+        iNo = int(iNo / 10)
 
+    return iSum
 
 def main():
-    iNo1 = int(input("Enter first number: "))
-    iNo2 = int(input("Enter second number: "))
-
-    iRet = chkGreater(iNo1, iNo2)
-    print("Greater number is: ", iRet)
+    iNo = int(input("Enter a number to Sum digits : "))
+    iRet = sumOfDigits(iNo)
+    print("The sum of digits in", iNo, "is", iRet)
 
 if(__name__ == "__main__"):
     main()
