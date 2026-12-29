@@ -1,16 +1,14 @@
-def chkVowel(ch):
-    if(ch == 'a' or ch == 'e' or ch == 'i' or ch == 'o' or ch == 'u' or ch == 'A' or ch == 'E' or ch == 'I' or ch == 'O' or ch == 'U'):
-        return True
-    else:
-        return False    
+Odd = lambda a: a % 2 != 0
 
 def main():
-    ch = input("Enter a character to check if it is vowel or not : ")
-    iRet = chkVowel(ch)
-    if(iRet == True):
-        print("The Given character", ch, "is a Vowel")
+    result = False
+    iNo1 = int(input("Enter first number: "))
+    
+    result = Odd(iNo1)
+    if result:
+        print(f"The number {iNo1} is odd: ")
     else:
-        print("The Given character", ch, "is not a Vowel")
+        print(f"The number {iNo1} is not odd:")
 
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()

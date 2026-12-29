@@ -1,12 +1,11 @@
-def areaOfRect(length, breadth):
-    area = length * breadth
-    return area
+Square = lambda x: x * x
 
 def main():
-    length = float(input("Enter the length of rectangle : "))
-    breadth = float(input("Enter the breadth of rectangle : "))
-    area = areaOfRect(length, breadth)
-    print("Area of rectangle is : ", area)
-
+    iValue = [1, 2, 3, 4, 5]
+    iRet = []
+    iRet = list(map(Square, iValue))
+        
+    print("Square of numbers are:", iRet)
+        
 if(__name__ == "__main__"):
-    main()  
+    main()

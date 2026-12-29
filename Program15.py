@@ -1,19 +1,13 @@
-def DisplayGrade(iMarks):
-    if iMarks >= 75:
-        print("Distinction")
+from functools import reduce
 
-    elif iMarks >= 60:
-        print("First Class")
-
-    elif iMarks >= 50:
-        print("Second Class")
-
-    else:
-        print("Fail")
+Maximum = lambda A,B: A if(A > B ) else B
 
 def main():
-    iMarks = int(input("Enter the marks to display grade : "))
-    DisplayGrade(iMarks)
-
+    iValue = [1, 2, 3, 4, 5]
+    iRet = 0
+    iRet = reduce(Maximum, iValue)
+        
+    print("Maximum of numbers is:", iRet)
+        
 if(__name__ == "__main__"):
     main()

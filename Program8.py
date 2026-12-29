@@ -1,25 +1,12 @@
-def add(iNo1, iNo2):
-    return iNo1 + iNo2
-
-def substract(iNo1, iNo2):
-    return iNo1 - iNo2
-
-def multiply(iNo1, iNo2):
-    return iNo1 * iNo2
-
-def divide(iNo1, iNo2):
-    if(iNo2 == 0):
-        return "Division by zero is not allowed."
-    return iNo1 / iNo2 
+Addition = lambda a , b: a + b
 
 def main():
+    
     iNo1 = int(input("Enter first number: "))
     iNo2 = int(input("Enter second number: "))
+    
+    result = Addition(iNo1, iNo2)
+    print(f"The addition of {iNo1} and {iNo2} is: {result}")
 
-    print("Addition:", add(iNo1, iNo2))
-    print("Subtraction:", substract(iNo1, iNo2))
-    print("Multiplication:", multiply(iNo1, iNo2))
-    print("Division:", divide(iNo1, iNo2))
-
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()
