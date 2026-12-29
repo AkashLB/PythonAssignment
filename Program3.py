@@ -1,14 +1,11 @@
-def sumOfDigits(iNo):
-    iSum = 0
-    while(iNo != 0):
-        iSum += (iNo % 10)
-        iNo = int(iNo / 10)
-    return iSum
+biggest = lambda a, b: a if a > b else b
 
 def main():
-    iNo = int(input("Enter a number to Sum digits : "))
-    iRet = sumOfDigits(iNo)
-    print("The sum of digits in", iNo, "is", iRet)
+    
+    iNo1 = int(input("Enter first number: "))
+    iNo2 = int(input("Enter second number: "))
+    result = biggest(iNo1, iNo2)
+    print(f"The biggest of {iNo1} and {iNo2} is: {result}")
 
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()

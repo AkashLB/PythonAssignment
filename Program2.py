@@ -1,15 +1,9 @@
-def sumOfDigits(iNo):
-    iSum = 0
-    while(iNo != 0):
-        iSum += (iNo % 10)
-        iNo = int(iNo / 10)
-
-    return iSum
+Cube = lambda x: x * x * x
 
 def main():
-    iNo = int(input("Enter a number to Sum digits : "))
-    iRet = sumOfDigits(iNo)
-    print("The sum of digits in", iNo, "is", iRet)
+    iNo = int(input("Enter a number: "))
+    result = Cube(iNo)
+    print(f"The cube of {iNo} is: {result}")
 
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()

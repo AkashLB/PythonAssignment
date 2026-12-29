@@ -1,24 +1,14 @@
-def Pallindrome(iNo):
-    iReverse = 0
-    iPallindrome = iNo
-
-    while (iNo > 0):
-        iDigit = iNo % 10
-        iReverse = (iReverse * 10) + iDigit
-        iNo = int(iNo / 10)
-
-    if(iPallindrome == iReverse):
-        return True
-    else:
-        return False
+Even = lambda a: a % 2 == 0
 
 def main():
-    iNo = int(input("Enter a number to check for Pallindrome : "))
-    iRet = Pallindrome(iNo)
-    if(iRet == True):
-        print("The Given number", iNo, "is a Pallindrome number")
+    result = False
+    iNo1 = int(input("Enter first number: "))
+    
+    result = Even(iNo1)
+    if result:
+        print(f"The number {iNo1} is even: ")
     else:
-        print("The Given number", iNo, "is not a Pallindrome number")
+        print(f"The number {iNo1} is not even:")
 
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()

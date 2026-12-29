@@ -1,12 +1,11 @@
-def areaOfCircle(radius):
-    pi = 3.14
-    area = pi * radius * radius
-    return area
+Even = lambda x: x % 2 == 0
 
 def main():
-    radius = float(input("Enter the radius of circle : "))
-    area = areaOfCircle(radius)
-    print("Area of circle is : ", area)
-
-if(__name__ == "__main__"): 
+    iValue = [1, 2, 3, 4, 5]
+    iRet = []
+    iRet = list(filter(Even, iValue))
+        
+    print("Even numbers are:", iRet)
+        
+if(__name__ == "__main__"):
     main()

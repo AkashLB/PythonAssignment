@@ -1,17 +1,13 @@
-def printReverse(iNo):
-    iReverse = 0
-
-    while (iNo > 0):
-        iDigit = iNo % 10
-        iReverse = (iReverse * 10) + iDigit
-        iNo = int(iNo / 10)
-
-    return iReverse
+Smallest = lambda a, b: a if a < b else b
 
 def main():
-    iNo = int(input("Enter a number to reverse digits : "))
-    iRet = printReverse(iNo)
-    print("The reversed number is", iRet)
 
-if(__name__ == "__main__"):
+    iNo1 = int(input("Enter first number: "))
+    iNo2 = int(input("Enter second number: "))
+    
+    result = Smallest(iNo1, iNo2)
+    
+    print(f"The smallest of {iNo1} and {iNo2} is: {result}")
+
+if __name__ == "__main__":
     main()

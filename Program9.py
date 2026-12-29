@@ -1,11 +1,12 @@
-def startFromOne(iNo):
-    for i in range(1, iNo + 1):
-        print(i, end=" ")
-    print()
+Multiply = lambda a , b: a * b
 
 def main():
-    iNo = int(input("Enter a number to print from 1 to N : "))
-    startFromOne(iNo)
+    
+    iNo1 = int(input("Enter first number: "))
+    iNo2 = int(input("Enter second number: "))
+    
+    result = Multiply(iNo1, iNo2)
+    print(f"The multiplication of {iNo1} and {iNo2} is: {result}")
 
-if(__name__ == "__main__"):
+if __name__ == "__main__":
     main()

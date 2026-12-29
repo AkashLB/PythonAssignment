@@ -1,22 +1,11 @@
-def chkPerfect(iNo):
-    iSum = 0
-    for i in range(1, iNo):
-        if(iNo % i == 0):
-            iSum += i
-
-    if(iSum == iNo):
-        return True
-    else:
-        return False
+Odd = lambda x: x % 2 != 0
 
 def main():
-    iNo = int(input("Enter a number to check if it is perfect: "))
-    iRet = chkPerfect(iNo)
-
-    if(iRet == True):
-        print("The Given number",iNo ,"is a Perfect number")
-    else:
-        print("The Given number",iNo ,"is not a Perfect number")
-
+    iValue = [1, 2, 3, 4, 5]
+    iRet = []
+    iRet = list(filter(Odd, iValue))
+        
+    print("Odd numbers are:", iRet)
+        
 if(__name__ == "__main__"):
     main()

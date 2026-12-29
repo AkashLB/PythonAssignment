@@ -1,11 +1,13 @@
-def startFromN(iNo):
-    for i in range(iNo, 0, -1):
-        print(i, end=" ")
-    print()
+Largest = lambda a , b , c : a if a > b and a > c else (b if b > c else c)
 
 def main():
-    iNo = int(input("Enter a number to print from N to 1 : "))
-    startFromN(iNo)
+    
+    iNo1 = int(input("Enter first number: "))
+    iNo2 = int(input("Enter second number: "))
+    iNo3 = int(input("Enter third number: "))
 
-if(__name__ == "__main__"):
+    result = Largest(iNo1, iNo2, iNo3)
+    print(f"The largest of {iNo1}, {iNo2}, and {iNo3} is: {result}")
+
+if __name__ == "__main__":
     main()

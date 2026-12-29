@@ -1,14 +1,14 @@
-def factor(iNo):
-    iCnt = 0
-    for i in range(1, iNo + 1):
-        if(iNo % i == 0):
-            print(i, end=" ")
-        
-    print()
+Divisible = lambda a: a % 5 == 0
 
 def main():
-    iNo = int(input("Enter a number to count factors : "))
-    factor(iNo)
+    result = False
+    iNo1 = int(input("Enter first number: "))
     
-if(__name__ == "__main__"):
+    result = Divisible(iNo1)
+    if result:
+        print(f"The number {iNo1} is divisible by 5: ")
+    else:
+        print(f"The number {iNo1} is not divisible by 5:")
+
+if __name__ == "__main__":
     main()
